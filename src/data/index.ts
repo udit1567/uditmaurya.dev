@@ -26,7 +26,7 @@ export const SITE = {
   title: "Udit Maurya",
   description:
     "Udit Maurya — Software & ML Engineer. Software Engineering Intern at CopperPilot, student at IIT Madras and MMMUT Gorakhpur.",
-  url: "https://udit-maurya.vercel.app",
+  url: "https://uditmaurya-dev.vercel.app",
 }
 
 export type Experience = {

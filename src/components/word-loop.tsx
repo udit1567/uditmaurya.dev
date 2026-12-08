@@ -14,9 +14,9 @@ export function WordLoop({ texts, interval = 3.5 }: { texts: readonly string[]; 
   const words = texts[i].split(" ")
 
   return (
-    <span className="relative inline-flex">
+    <span className="relative inline-flex whitespace-nowrap">
       <AnimatePresence mode="popLayout" initial={false}>
-        <motion.span key={i} className="inline-flex flex-wrap">
+        <motion.span key={i} className="inline-flex whitespace-nowrap">
           {words.map((w, j) => (
             <motion.span
               key={j}
